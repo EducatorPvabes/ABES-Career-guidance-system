@@ -156,12 +156,6 @@ RandomForest + rule-based skill match blend), skill-gap analysis, roadmap
 generator with progress tracking, placement readiness score, AI chat mentor
 (rule-based, with optional Gemini upgrade).
 
-**Not implemented (left as extension points, following the same file
-patterns):** faculty/admin portals, voice counselling, emotion/personality
-detection, GitHub/LinkedIn import, notifications, PDF report export. Each
-of these can be added as a new route in `server/src/routes`, a matching
-Mongoose model, and a new page in `client/src/pages` — the same shape
-used throughout this codebase.
 HOW TO RUN THIS PROJECT (3 TERMINALS REQUIRED)
 ================================================
 
